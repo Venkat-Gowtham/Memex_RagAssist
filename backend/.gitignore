@@ -1,0 +1,73 @@
+# ========================
+# Environment & Secrets
+# ========================
+.env
+.env.*
+.env.example
+credentials.json
+token.json
+
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+*.pyc
+
+# ========================
+# Virtual Environment
+# ========================
+venv/
+.venv/
+env/
+ENV/
+.python-version
+
+# ========================
+# Distribution / Packaging
+# ========================
+build/
+dist/
+*.egg-info/
+*.egg
+.eggs/
+site-packages/
+
+# ========================
+# Testing
+# ========================
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+*.log
+
+# ========================
+# Type Checkers & Linters
+# ========================
+.mypy_cache/
+.ruff_cache/
+.dmypy.json
+
+# ========================
+# IDE & Editors
+# ========================
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# ========================
+# Project-Specific
+# ========================
+# ChromaDB vector store (can be regenerated from source docs)
+chroma_db/
+
+# Uploaded documents (if stored locally)
+uploads/
+data/raw/
